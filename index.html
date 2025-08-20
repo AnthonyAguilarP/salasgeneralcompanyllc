@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Construction LLC - Construcción de Lujo</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>ELITE CONSTRUCTION</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Inicio</a>
+                <a href="#projects" class="nav-link">Proyectos</a>
+                <a href="#services" class="nav-link">Servicios</a>
+                <a href="#about" class="nav-link">Nosotros</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Construimos el Futuro</h1>
+            <p class="hero-subtitle">Excelencia en cada detalle, innovación en cada proyecto</p>
+            <button class="cta-button">
+                <span>Explorar Proyectos</span>
+                <i class="fas fa-arrow-right"></i>
+            </button>
+        </div>
+        <!-- Agregando imagen PNG flotante que se superpone al hero -->
+        <div class="hero-floating-image">
+            <img src="/placeholder.svg?height=600&width=500" alt="Construction Professional" class="floating-img">
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Projects Carousel Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestros Proyectos</h2>
+                <p class="section-subtitle">Cada obra es una obra maestra</p>
+            </div>
+            
+            <div class="carousel-container">
+                <div class="carousel-wrapper">
+                    <div class="carousel-track" id="carousel-track">
+                        <div class="carousel-slide active">
+                            <div class="slide-image">
+                                <img src="/placeholder.svg?height=600&width=800" alt="Residencial de Lujo">
+                            </div>
+                            <div class="slide-content">
+                                <h3>Residencial Premium</h3>
+                                <p>Complejo residencial de alta gama con acabados de lujo y tecnología inteligente</p>
+                                <div class="slide-stats">
+                                    <span><i class="fas fa-home"></i> 120 Unidades</span>
+                                    <span><i class="fas fa-calendar"></i> 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-slide">
+                            <div class="slide-image">
+                                <img src="/placeholder.svg?height=600&width=800" alt="Torre Corporativa">
+                            </div>
+                            <div class="slide-content">
+                                <h3>Torre Corporativa</h3>
+                                <p>Edificio de oficinas de 25 pisos con certificación LEED y diseño sostenible</p>
+                                <div class="slide-stats">
+                                    <span><i class="fas fa-building"></i> 25 Pisos</span>
+                                    <span><i class="fas fa-leaf"></i> LEED Gold</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-slide">
+                            <div class="slide-image">
+                                <img src="/placeholder.svg?height=600&width=800" alt="Centro Comercial">
+                            </div>
+                            <div class="slide-content">
+                                <h3>Centro Comercial Elite</h3>
+                                <p>Complejo comercial de última generación con espacios innovadores y experiencias únicas</p>
+                                <div class="slide-stats">
+                                    <span><i class="fas fa-store"></i> 200 Locales</span>
+                                    <span><i class="fas fa-users"></i> 50K Visitantes/día</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="carousel-slide">
+                            <div class="slide-image">
+                                <img src="/placeholder.svg?height=600&width=800" alt="Complejo Industrial">
+                            </div>
+                            <div class="slide-content">
+                                <h3>Complejo Industrial</h3>
+                                <p>Instalaciones industriales de vanguardia con tecnología automatizada y eficiencia energética</p>
+                                <div class="slide-stats">
+                                    <span><i class="fas fa-industry"></i> 50,000 m²</span>
+                                    <span><i class="fas fa-bolt"></i> Automatizado</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev-btn" id="prev-btn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="carousel-btn next-btn" id="next-btn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                
+                <div class="carousel-indicators" id="carousel-indicators">
+                    <span class="indicator active" data-slide="0"></span>
+                    <span class="indicator" data-slide="1"></span>
+                    <span class="indicator" data-slide="2"></span>
+                    <span class="indicator" data-slide="3"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestros Servicios</h2>
+                <p class="section-subtitle">Soluciones integrales de construcción</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-drafting-compass"></i>
+                    </div>
+                    <h3>Diseño Arquitectónico</h3>
+                    <p>Creamos espacios únicos que combinan funcionalidad, estética y sostenibilidad</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <h3>Construcción General</h3>
+                    <p>Ejecutamos proyectos de cualquier escala con los más altos estándares de calidad</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Renovaciones</h3>
+                    <p>Transformamos espacios existentes en ambientes modernos y funcionales</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3>Gestión de Proyectos</h3>
+                    <p>Supervisamos cada etapa del proceso constructivo garantizando tiempos y presupuestos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Elite Construction LLC</h2>
+                    <p class="about-description">
+                        Con más de 15 años de experiencia en el sector de la construcción, nos hemos consolidado 
+                        como líderes en proyectos de alta gama. Nuestro compromiso con la excelencia y la innovación 
+                        nos ha permitido crear espacios que trascienden las expectativas de nuestros clientes.
+                    </p>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Proyectos Completados</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Años de Experiencia</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">98%</span>
+                            <span class="stat-label">Satisfacción del Cliente</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="/placeholder.svg?height=500&width=600" alt="Nuestro Equipo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Elite Construction LLC</h3>
+                    <p>Construyendo el futuro con excelencia e innovación</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#">Diseño Arquitectónico</a></li>
+                        <li><a href="#">Construcción General</a></li>
+                        <li><a href="#">Renovaciones</a></li>
+                        <li><a href="#">Gestión de Proyectos</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> info@eliteconstruction.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Construction Ave, City, State 12345</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Elite Construction LLC. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="/script.js"></script>
+</body>
+</html>
